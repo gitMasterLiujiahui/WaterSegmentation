@@ -1,0 +1,108 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (large files - consider using Git LFS for these)
+*.pth
+*.pt
+*.h5
+*.pkl
+*.joblib
+
+# Training logs and checkpoints
+runs/
+logs/
+checkpoints/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files (except the data_split and yolo_data directories which contain the actual dataset)
+# Note: We want to keep data_split/ and yolo_data/ but ignore other data files
+*.csv
+*.json
+*.xml
+
+# Results and outputs (optional - if you want to keep them, remove these lines)
+results/
+outputs/
+
+# Large evaluation files (optional - can be regenerated)
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+
+# Exceptions - we want to keep these specific directories and their contents
+deepLabv3/data_split/
+yolo/yolo_data/
+
+# But ignore cache files within these directories
+deepLabv3/data_split/**/.DS_Store
+yolo/yolo_data/**/.DS_Store
